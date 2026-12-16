@@ -1,0 +1,5 @@
+implementation,epoch_s,training_batches,mean_batch_s,optimizer_calls
+ERAs,18.546,282,0.040517,282
+GELU,23.002,282,0.042959,282
+Optimised CUDA,18.232,282,0.035379,282
+Rationals Model,34.857,282,0.11281,564

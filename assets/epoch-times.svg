@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="245" viewBox="0 0 1000 245" role="img" aria-labelledby="name description" font-family="Helvetica Neue,Arial,sans-serif">
+  <title id="name">Rational activation · training time per epoch</title>
+  <desc id="description">Two training epoch bars show 23.436 seconds for PyTorch rational and 12.668 seconds for CUDA rational, 45.9% less time.</desc>
+  <rect width="1000" height="245" rx="14" fill="#102338"/>
+  <g fill="#f3f8ff" font-weight="600">
+    <text x="34" y="43" font-size="24">Training time per epoch</text>
+    <text x="964" y="43" font-size="17" text-anchor="end" fill="#bed0dd">October 2024   ·   282 batches   ·   28 optimizer calls</text>
+    <path d="M34 65H966" stroke="#375371"/>
+    <text x="34" y="111" font-size="19">PyTorch</text>
+    <text x="34" y="167" font-size="19">Custom CUDA</text>
+    <rect x="200" y="88" width="703.08" height="33" rx="5" fill="#9ec9ff"/>
+    <rect x="200" y="144" width="380.04" height="33" rx="5" fill="#6ae2cb"/>
+    <g fill="#102338" font-size="18" text-anchor="end">
+      <text x="890" y="111">23.436 s</text>
+      <text x="567" y="167">12.668 s</text>
+    </g>
+    <text x="600" y="167" font-size="19" fill="#6ae2cb">45.9% less time</text>
+  </g>
+  <g fill="#adc4d7" font-size="16" text-anchor="middle">
+    <path d="M200 191v7m150-7v7m150-7v7m150-7v7m150-7v7m150-7v7" stroke="#63849f"/>
+    <text x="200" y="220">0</text><text x="350" y="220">5</text>
+    <text x="500" y="220">10</text><text x="650" y="220">15</text>
+    <text x="800" y="220">20</text><text x="950" y="220">25 s</text>
+  </g>
+</svg>
