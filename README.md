@@ -6,7 +6,9 @@
 
 At TU Darmstadt’s AI/ML Lab, I wrote CUDA forward and backward kernels to make the lab’s learnable rational activations more efficient to use across PyTorch models. The activation is based on [Padé Activation Units](https://arxiv.org/abs/1907.06732) by Molina, Schramowski and Kersting.
 
-![Two training epoch bars show 23.436 seconds for PyTorch rational and 12.668 seconds for CUDA rational, 45.9% less time.](assets/epoch-times.svg)
+![PyTorch takes 23.436 seconds per training epoch and CUDA takes 12.668 seconds, a 45.9% reduction. Each epoch has 282 batches and 28 optimizer calls.](assets/epoch-times.svg)
+
+[View the plotting script](figures/plot.py)
 
 In this [October 2024 comparison](benchmarks/README.md#october-2024), a training epoch took **12.668 seconds with CUDA** and **23.436 seconds with PyTorch**. Both profiles recorded 282 batches and 28 optimizer calls. The complete training epoch took **45.9% less time**.
 
